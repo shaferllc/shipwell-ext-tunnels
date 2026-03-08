@@ -1,0 +1,6 @@
+{
+  "id": "tunnels",
+  "name": "Tunnels",
+  "version": "1.0.0",
+  "description": "Expose local ports via secure public URLs for sharing and webhooks."
+}
